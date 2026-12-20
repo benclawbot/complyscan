@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/complyscan-banner.svg" alt="ComplyScan" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="ComplyScan" width="100%" />
 </p>
 
 # ComplyScan — GDPR Compliance Checker
