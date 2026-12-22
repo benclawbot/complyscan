@@ -55,7 +55,7 @@
     "@types/uuid": "^10.0.0",
     "@vitejs/plugin-react": "^6.0.1",
     "autoprefixer": "^10.4.27",
-    "eslint": "^9.39.4",
+    "eslint": "^10.17.0",
     "eslint-config-next": "^16.2.1",
     "playwright": "^1.58.2",
     "postcss": "^8.5.8",
